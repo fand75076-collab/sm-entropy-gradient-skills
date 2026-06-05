@@ -1,0 +1,19 @@
+{
+  "name": "sm-entropy-gradient-skills",
+  "description": "AI skill pack for the S/m entropy-gradient model: political systems, Chinese enterprise data restoration, and nested subsystem analysis.",
+  "version": "0.1.0",
+  "author": "repository owner",
+  "skills": [
+    "skills/sm-entropy-gradient-core",
+    "skills/sm-political-system-analysis",
+    "skills/sm-china-enterprise-data-restore",
+    "skills/sm-subsystem-diff-resilience"
+  ],
+  "model_principles": [
+    "Separate verified facts from structural inference.",
+    "Restore surface data before using it.",
+    "Analyze causal chains, feedback chains, entropy flow, and complexity direction.",
+    "Treat exit rights and control gaps as structural variables."
+  ]
+}
+

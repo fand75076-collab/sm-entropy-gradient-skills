@@ -1,0 +1,4 @@
+interface:
+  display_name: "S/m Political Analysis"
+  short_description: "Political entropy analysis"
+  default_prompt: "Analyze this political event using the S/m entropy-gradient political model."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "S/m Entropy Core"
+  short_description: "Core entropy system model"
+  default_prompt: "Use the S/m entropy-gradient core framework to analyze this system."

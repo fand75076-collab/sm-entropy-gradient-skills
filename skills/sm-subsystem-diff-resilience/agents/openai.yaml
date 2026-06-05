@@ -1,0 +1,4 @@
+interface:
+  display_name: "S/m Subsystem Diff"
+  short_description: "Analyze nested subsystem gaps"
+  default_prompt: "Analyze this subsystem situation using the S/m subsystem-difference framework."

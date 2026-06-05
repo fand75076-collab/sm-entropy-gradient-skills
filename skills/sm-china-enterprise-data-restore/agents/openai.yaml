@@ -1,0 +1,4 @@
+interface:
+  display_name: "S/m Enterprise Restore"
+  short_description: "Restore China enterprise data"
+  default_prompt: "Restore this Chinese enterprise data using the S/m model before making any forecast."
